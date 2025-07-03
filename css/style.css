@@ -1,0 +1,126 @@
+body {
+  font-family: sans-serif;
+}
+
+.navbar {
+  background-color: #1e202b;
+}
+
+.nav-item a {
+  color: white;
+  border: 2px solid transparent;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.logo p {
+  font-size: 10px;
+  color: rgb(185, 185, 185);
+}
+
+.logo img {
+  width: 35%;
+}
+
+.home {
+  color: #009ad8 !important;
+  border: 2px solid #009ad8 !important;
+  border-radius: 9999px;
+}
+
+.nav-item a:hover {
+  color: #009ad8 !important;
+  border: 2px solid #009ad8;
+  border-radius: 9999px;
+}
+
+.background-img {
+  background-image: url(../images/imgi_6_banner.png);
+  background-repeat: no-repeat;
+  background-color: #1e202b;
+}
+
+input:focus{
+  outline: none;
+}
+
+.search {
+  background-color: #1e202b;
+  border: transparent !important;
+}
+
+.find {
+  background-color: #009ad8;
+  border: transparent !important;
+  color: white !important;
+  right: 1%;
+}
+
+.main-temp{
+  background-color: #323544;
+  color: white;
+}
+
+.title{
+  background-color: #2D303D;
+}
+
+.temp{
+  font-size:90px;
+  font-weight: 800;
+}
+
+.cond{
+  width: 60%;
+}
+
+.card{
+  border : 0px solid transparent;
+  border-radius: 0%;
+}
+
+.title-2{
+  background-color: #222531
+}
+
+.body-2{
+  background-color: #262936;
+}
+
+.card{
+  height: 400px;
+}
+
+.weather-cond {
+  color:#0696D3
+}
+
+footer{
+  background-color: #262936;
+}
+
+.items-left{
+  width:65%
+}
+
+
+
+.icon-circle {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 40px;
+      height: 40px;
+      border: 2px solid transparent;  
+      border-radius: 50%;      
+      font-size: 20px;         
+      color: #009AD8;            
+      background-color: #1E202B;  
+      transition: all 0.3s;
+    }
+
+.icon-circle:hover {
+      color: white;            
+      background-color: #009AD8;  
+      cursor: pointer;
+    }

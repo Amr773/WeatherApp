@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Weather</title>
+  </head>
+  <body class="background-img">
+    <nav class="navbar navbar-expand-lg py-5">
+      <div class="container-fluid d-flex flex-row justify-content-around">
+        <div
+          class="logo d-flex flex-row align-items-center justify-content-center"
+        >
+          <img src="images/logo@2x.png" alt="weather-logo" />
+          <div class="logo-text mx-2">
+            <a class="navbar-brand text-white fs-6 fw-bold" href="#">Weather</a>
+            <p class="my-0">tagline goes here</p>
+          </div>
+        </div>
+        <div class="d-inline" id="navbarNavDropdown">
+          <ul class="navbar-nav gap-3">
+            <li class="nav-item d-flex flex-column justify-content-center">
+              <a class="active py-0 px-4 home" aria-current="page" href="#"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item d-flex flex-column justify-content-center">
+              <a class="px-4 py-0" href="#">News</a>
+            </li>
+            <li class="nav-item d-flex flex-column justify-content-center">
+              <a class="px-4 py-0" href="#">Live cameras</a>
+            </li>
+            <li class="nav-item d-flex flex-column justify-content-center">
+              <a class="px-4 py-0" href="#">Photos</a>
+            </li>
+            <li class="nav-item d-flex flex-column justify-content-center">
+              <a class="px-4 py-0" href="#">Contacts</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="background-img">
+      <div class="container">
+        <div class="row gx-0">
+          <div
+            class="col-12 d-flex flex-row justify-content-center align-items-center position-relative"
+          >
+            <input
+              class="search border text-white rounded-pill p-3 w-100 mt-5"
+              type="search"
+              id="search"
+              placeholder="Find your location..."
+              aria-label="Search"
+            />
+            <button
+              type="button"
+              id="find"
+              class="find mt-5 border rounded-pill py-2 px-5 position-absolute"
+            >
+              Find
+            </button>
+          </div>
+          <div class="col-4">
+            <div class="card mt-5 main-temp">
+              <div class="card-body p-0">
+                <div
+                  class="title px-2 py-2 fs-6 d-flex flex-row justify-content-between align-items-center"
+                >
+                  <p class="m-0 card-title" id="weather1-day">Sunday</p>
+                  <p class="m-0" id="weather1-date">29June</p>
+                </div>
+                <p class="card-text mt-4 mx-4 mb-0 fs-5" id="first-location">
+                  Cairo
+                </p>
+                <div
+                  class="temp d-flex flex-row ms-4 justify-content-start align-items-center"
+                >
+                  <p class="card-text m-0" id="first-temp">33.2°C</p>
+                  <img src="https://cdn.weatherapi.com/weather/64x64/day/116.png" class="w-25" id="climate1-img" alt="" />
+                </div>
+                <p class="card-text ms-4 weather-cond" id="climate1">Sunny</p>
+                <div
+                  class="cond ms-4 mb-4 d-flex flex-row justify-content-between align-items-center"
+                >
+                  <span><i class="fa-solid fa-umbrella"></i> 20%</span>
+                  <span><i class="fa-solid fa-wind"></i> 18km/h</span>
+                  <span><i class="fa-solid fa-compass"></i> East</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card mt-5 main-temp">
+              <div class="card-body body-2 p-0">
+                <div
+                  class="title-2 px-2 py-2 fs-6 d-flex flex-row justify-content-center align-items-center"
+                >
+                  <p class="m-0 card-title" id="weather2-day">Sunday</p>
+                </div>
+                <div
+                  class="card-container d-flex flex-column justify-content-around align-items-center"
+                >
+                  <img src="images/imgi_2_113.png" id="climate2-img" class="mt-5 mb-4" alt="" />
+                  <p class="card-text m-0 fs-4 fw-bold" id="temp2-high">33.2°C</p>
+                  <p class="card-text m-0" id="temp2-low">25°</p>
+                  <p class="card-text mt-3 weather-cond" id="climate2">Sunny</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card mt-5 main-temp">
+              <div class="card-body p-0">
+                <div
+                  class="title px-2 py-2 fs-6 d-flex flex-row justify-content-center align-items-center"
+                >
+                  <p class="m-0 card-title" id="weather3-day">Sunday</p>
+                </div>
+                <div
+                  class="card-container d-flex flex-column justify-content-around align-items-center"
+                >
+                  <img src="images/imgi_2_113.png" id="climate3-img" class="mt-5 mb-4" alt="" />
+                  <p class="card-text m-0 fs-4 fw-bold" id="temp3-high">33.5°C</p>
+                  <p class="card-text m-0" id="temp3-low">25°</p>
+                  <p class="card-text mt-3 weather-cond" id="climate3">Sunny</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="footer mt-5 pt-5 pb-5">
+      <div
+        class="items container d-flex flex-row justify-content-between align-items-center"
+      >
+        <div class="items-left">
+          <div
+            class="w-50 d-flex flex-row w-100 justify-content-center align-items-center position-relative"
+          >
+            <input
+              class="search border text-white rounded-pill p-3 w-100 mt-5"
+              type="search"
+              placeholder="Enter your email to subscribe..."
+              aria-label="Search"
+            />
+            <button
+              type="button"
+              class="find mt-5 border rounded-pill py-2 px-3 position-absolute"
+            >
+              Subscribe
+            </button>
+          </div>
+          <p class="text-white mt-4">
+            Copyright 2014 Company name. Designed by Themezy. All rights
+            reserved
+          </p>
+        </div>
+        <div class="items-right me-5">
+          <i class="fa-brands fa-facebook-f icon-circle"></i>
+          <i class="fa-brands fa-twitter icon-circle"></i>
+          <i class="fa-brands fa-google icon-circle"></i>
+          <i class="fa-brands fa-pinterest icon-circle"></i>
+        </div>
+      </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
